@@ -1,0 +1,7 @@
+{
+  "AES-256-GCM_round_trip": true,
+  "AES-GCM_wrong_AAD_rejected": true,
+  "RSA-2048_PSS_signature_verified": true,
+  "RSA_PSS_modified_message_rejected": true,
+  "bcrypt_runtime_test": "NOT RUN \u2014 bcrypt package unavailable in execution environment; implementation and test included for user environment"
+}
